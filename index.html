@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Compass Voyage · Agence de voyage</title>
-  <meta name="description" content="Compass Voyage : séjours organisés au Maroc et ailleurs, billets d'avion, Omra & Hajj. Trouvez le voyage qui vous ressemble.">
+  <title data-i18n="meta.title">Compass Voyage · Agence de voyage</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Compass Voyage : séjours organisés au Maroc et ailleurs, billets d'avion, Omra & Hajj. Trouvez le voyage qui vous ressemble.">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,16 +14,22 @@
 <body>
 
 <header class="site-header" id="top">
-  <a class="brand" href="#top" aria-label="Compass Voyage, accueil">
+  <a class="brand" href="#top" data-i18n-attr="aria-label:nav.home" aria-label="Compass Voyage, accueil">
     <img src="assets/img/logo-embleme.png" alt="" width="56" height="38">
     <span class="brand-text"><span class="brand-name">Compass</span><span class="brand-sub">Voyage</span></span>
   </a>
-  <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+  <div class="header-right">
+    <div class="lang-switch" role="group" aria-label="Langue / Language">
+      <button type="button" data-lang="fr" lang="fr">FR</button>
+      <button type="button" data-lang="en" lang="en">EN</button>
+    </div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+  </div>
   <nav id="nav" class="nav">
-    <a href="#trouver">Trouver mon voyage</a>
-    <a href="#forfaits">Nos forfaits</a>
-    <a href="#services">Services</a>
-    <a href="#contact" class="nav-cta">Contact</a>
+    <a href="#trouver" data-i18n="nav.finder">Trouver mon voyage</a>
+    <a href="#forfaits" data-i18n="nav.packages">Nos forfaits</a>
+    <a href="#services" data-i18n="nav.services">Services</a>
+    <a href="#contact" class="nav-cta" data-i18n="nav.contact">Contact</a>
   </nav>
 </header>
 
@@ -31,79 +37,79 @@
   <section class="hero">
     <div class="hero-overlay"></div>
     <div class="hero-content">
-      <p class="eyebrow">Agence de voyage</p>
-      <h1>Le Maroc et le monde,<br>à votre mesure</h1>
-      <p class="lead">Dunes du Sahara, lagune de Dakhla, rives du Bosphore : dites-nous ce qui vous fait rêver, nous vous proposons le séjour qui vous ressemble.</p>
+      <p class="eyebrow" data-i18n="hero.eyebrow">Agence de voyage</p>
+      <h1 data-i18n="hero.title">Le Maroc et le monde,<br>à votre mesure</h1>
+      <p class="lead" data-i18n="hero.lead">Dunes du Sahara, lagune de Dakhla, rives du Bosphore : dites-nous ce qui vous fait rêver, nous vous proposons le séjour qui vous ressemble.</p>
       <div class="hero-actions">
-        <a class="btn btn-gold" href="#trouver">Trouver mon voyage</a>
-        <a class="btn btn-ghost" href="#forfaits">Voir les forfaits</a>
+        <a class="btn btn-gold" href="#trouver" data-i18n="hero.cta1">Trouver mon voyage</a>
+        <a class="btn btn-ghost" href="#forfaits" data-i18n="hero.cta2">Voir les forfaits</a>
       </div>
     </div>
   </section>
 
   <section class="section finder" id="trouver">
     <div class="section-head">
-      <p class="eyebrow">Recommandation personnalisée</p>
-      <h2>Quel voyage est fait pour vous ?</h2>
-      <p class="muted">Répondez à quelques questions, nous classons nos forfaits selon vos envies.</p>
+      <p class="eyebrow" data-i18n="finder.eyebrow">Recommandation personnalisée</p>
+      <h2 data-i18n="finder.title">Quel voyage est fait pour vous ?</h2>
+      <p class="muted" data-i18n="finder.intro">Répondez à quelques questions, nous classons nos forfaits selon vos envies.</p>
     </div>
 
     <form id="finder-form" class="finder-form" autocomplete="off">
       <fieldset>
-        <legend>1. Qu'est-ce qui vous attire ? <span class="hint">(plusieurs choix possibles)</span></legend>
+        <legend><span data-i18n="q1">1. Qu'est-ce qui vous attire ?</span> <span class="hint" data-i18n="q1.hint">(plusieurs choix possibles)</span></legend>
         <div class="chips" data-name="envies" data-multi="true">
-          <button type="button" data-value="desert">🏜️ Désert & dunes</button>
-          <button type="button" data-value="plage">🏖️ Plage & mer</button>
-          <button type="button" data-value="culture">🕌 Culture & patrimoine</button>
-          <button type="button" data-value="ville">🏙️ Ville & magasinage</button>
-          <button type="button" data-value="detente">♨️ Détente & bien-être</button>
-          <button type="button" data-value="aventure">🚙 Aventure & sensations</button>
-          <button type="button" data-value="nature">🌿 Nature & paysages</button>
-          <button type="button" data-value="gastronomie">🍵 Gastronomie</button>
+          <button type="button" data-value="desert" data-i18n="opt.desert">🏜️ Désert & dunes</button>
+          <button type="button" data-value="plage" data-i18n="opt.plage">🏖️ Plage & mer</button>
+          <button type="button" data-value="culture" data-i18n="opt.culture">🕌 Culture & patrimoine</button>
+          <button type="button" data-value="ville" data-i18n="opt.ville">🏙️ Ville & magasinage</button>
+          <button type="button" data-value="detente" data-i18n="opt.detente">♨️ Détente & bien-être</button>
+          <button type="button" data-value="aventure" data-i18n="opt.aventure">🚙 Aventure & sensations</button>
+          <button type="button" data-value="nature" data-i18n="opt.nature">🌿 Nature & paysages</button>
+          <button type="button" data-value="gastronomie" data-i18n="opt.gastronomie">🍵 Gastronomie</button>
         </div>
       </fieldset>
 
       <fieldset>
-        <legend>2. Combien de temps partez-vous ?</legend>
+        <legend data-i18n="q2">2. Combien de temps partez-vous ?</legend>
         <div class="chips" data-name="duree">
-          <button type="button" data-value="court">Un long week-end (3-4 jours)</button>
-          <button type="button" data-value="long">Une semaine ou plus</button>
-          <button type="button" data-value="any">Peu importe</button>
+          <button type="button" data-value="court" data-i18n="opt.court">Un long week-end (3-4 jours)</button>
+          <button type="button" data-value="long" data-i18n="opt.long">Une semaine ou plus</button>
+          <button type="button" data-value="any" data-i18n="opt.anyDuree">Peu importe</button>
         </div>
       </fieldset>
 
       <fieldset>
-        <legend>3. Votre budget par personne ?</legend>
+        <legend data-i18n="q3">3. Votre budget par personne ?</legend>
         <div class="chips" data-name="budget">
-          <button type="button" data-value="eco">Moins de 6 000 MAD</button>
-          <button type="button" data-value="moyen">6 000 à 9 000 MAD</button>
-          <button type="button" data-value="confort">Plus de 9 000 MAD</button>
-          <button type="button" data-value="any">Je ne sais pas encore</button>
+          <button type="button" data-value="eco" data-i18n="opt.eco">Moins de 6 000 MAD</button>
+          <button type="button" data-value="moyen" data-i18n="opt.moyen">6 000 à 9 000 MAD</button>
+          <button type="button" data-value="confort" data-i18n="opt.confort">Plus de 9 000 MAD</button>
+          <button type="button" data-value="any" data-i18n="opt.anyBudget">Je ne sais pas encore</button>
         </div>
       </fieldset>
 
       <fieldset>
-        <legend>4. Quel rythme préférez-vous ?</legend>
+        <legend data-i18n="q4">4. Quel rythme préférez-vous ?</legend>
         <div class="chips" data-name="rythme">
-          <button type="button" data-value="1">Tranquille</button>
-          <button type="button" data-value="2">Équilibré</button>
-          <button type="button" data-value="3">Bien rempli</button>
+          <button type="button" data-value="1" data-i18n="opt.r1">Tranquille</button>
+          <button type="button" data-value="2" data-i18n="opt.r2">Équilibré</button>
+          <button type="button" data-value="3" data-i18n="opt.r3">Bien rempli</button>
         </div>
       </fieldset>
 
       <fieldset>
-        <legend>5. Avec qui voyagez-vous ?</legend>
+        <legend data-i18n="q5">5. Avec qui voyagez-vous ?</legend>
         <div class="chips" data-name="groupe">
-          <button type="button" data-value="couple">En couple</button>
-          <button type="button" data-value="amis">Entre amis</button>
-          <button type="button" data-value="famille">En famille</button>
-          <button type="button" data-value="solo">Seul·e</button>
+          <button type="button" data-value="couple" data-i18n="opt.couple">En couple</button>
+          <button type="button" data-value="amis" data-i18n="opt.amis">Entre amis</button>
+          <button type="button" data-value="famille" data-i18n="opt.famille">En famille</button>
+          <button type="button" data-value="solo" data-i18n="opt.solo">Seul·e</button>
         </div>
       </fieldset>
 
       <div class="finder-actions">
-        <button type="submit" class="btn btn-red">Voir mes recommandations</button>
-        <button type="reset" class="btn btn-link">Recommencer</button>
+        <button type="submit" class="btn btn-red" data-i18n="finder.submit">Voir mes recommandations</button>
+        <button type="reset" class="btn btn-link" data-i18n="finder.reset">Recommencer</button>
       </div>
     </form>
 
@@ -112,51 +118,51 @@
 
   <section class="section packages" id="forfaits">
     <div class="section-head">
-      <p class="eyebrow">Nos forfaits</p>
-      <h2>Séjours organisés</h2>
-      <p class="muted">Vols, hébergement, transferts et excursions réunis dans un seul forfait.</p>
+      <p class="eyebrow" data-i18n="pk.eyebrow">Nos forfaits</p>
+      <h2 data-i18n="pk.title">Séjours organisés</h2>
+      <p class="muted" data-i18n="pk.intro">Vols, hébergement, transferts et excursions réunis dans un seul forfait.</p>
     </div>
-    <div class="filter-bar" id="filter-bar" role="toolbar" aria-label="Filtrer les forfaits">
-      <button type="button" class="active" data-filter="all">Tous</button>
-      <button type="button" data-filter="desert">Désert</button>
-      <button type="button" data-filter="plage">Plage</button>
-      <button type="button" data-filter="culture">Culture</button>
-      <button type="button" data-filter="court">Courts séjours</button>
+    <div class="filter-bar" id="filter-bar" role="toolbar">
+      <button type="button" class="active" data-filter="all" data-i18n="f.all">Tous</button>
+      <button type="button" data-filter="desert" data-i18n="f.desert">Désert</button>
+      <button type="button" data-filter="plage" data-i18n="f.plage">Plage</button>
+      <button type="button" data-filter="culture" data-i18n="f.culture">Culture</button>
+      <button type="button" data-filter="court" data-i18n="f.court">Courts séjours</button>
     </div>
     <div class="cards" id="cards"></div>
   </section>
 
   <section class="section services" id="services">
     <div class="section-head">
-      <p class="eyebrow">Nos services</p>
-      <h2>Un seul interlocuteur pour tout votre voyage</h2>
+      <p class="eyebrow" data-i18n="sv.eyebrow">Nos services</p>
+      <h2 data-i18n="sv.title">Un seul interlocuteur pour tout votre voyage</h2>
     </div>
     <div class="service-grid">
       <article class="service">
         <div class="service-icon">✈</div>
-        <h3>Billets d'avion</h3>
-        <p>Votre conseiller trouve et réserve vos vols, y compris le trajet vers le point de départ de votre forfait.</p>
+        <h3 data-i18n="sv.flights">Billets d'avion</h3>
+        <p data-i18n="sv.flights.text">Votre conseiller trouve et réserve vos vols, y compris le trajet vers le point de départ de votre forfait.</p>
       </article>
       <article class="service">
         <div class="service-icon">🕋</div>
-        <h3>Omra & Hajj</h3>
-        <p>Un accompagnement pour préparer votre pèlerinage. Contactez-nous pour connaître les prochains départs.</p>
+        <h3 data-i18n="sv.omra">Omra & Hajj</h3>
+        <p data-i18n="sv.omra.text">Un accompagnement pour préparer votre pèlerinage. Contactez-nous pour connaître les prochains départs.</p>
       </article>
       <article class="service">
         <div class="service-icon">🧭</div>
-        <h3>Séjours organisés</h3>
-        <p>Des circuits clés en main au Maroc et à l'étranger, avec nos partenaires sur place.</p>
+        <h3 data-i18n="sv.tours">Séjours organisés</h3>
+        <p data-i18n="sv.tours.text">Des circuits clés en main au Maroc et à l'étranger, avec nos partenaires sur place.</p>
       </article>
     </div>
   </section>
 
   <section class="section contact" id="contact">
     <div class="contact-card">
-      <img src="assets/img/logo-compass-voyage.jpg" alt="Logo Compass Voyage" class="contact-logo">
+      <img src="assets/img/logo-compass-voyage.jpg" alt="Compass Voyage" class="contact-logo">
       <div>
-        <p class="eyebrow">Parlons de votre voyage</p>
-        <h2>Contactez votre conseiller</h2>
-        <p>Une question, une demande de devis ou de réservation ? Écrivez à votre conseiller.</p>
+        <p class="eyebrow" data-i18n="ct.eyebrow">Parlons de votre voyage</p>
+        <h2 data-i18n="ct.title">Contactez votre conseiller</h2>
+        <p data-i18n="ct.text">Une question, une demande de devis ou de réservation ? Écrivez à votre conseiller.</p>
         <div class="contact-lines" data-contact></div>
       </div>
     </div>
@@ -164,11 +170,13 @@
 </main>
 
 <footer class="site-footer">
-  <p><strong>Compass Voyage</strong> · Billets d'avion · Omra & Hajj · Séjours organisés</p>
-  <p class="small">Les prix sont indiqués en dirhams marocains (MAD), par personne, au départ de Casablanca, et peuvent changer. Votre conseiller confirme le prix et les disponibilités avant toute réservation.</p>
+  <p><strong>Compass Voyage</strong> · <span data-i18n="ft.services">Billets d'avion · Omra & Hajj · Séjours organisés</span></p>
+  <p class="small" data-i18n="ft.note">Les prix sont indiqués en dirhams marocains (MAD), par personne, au départ de Casablanca, et peuvent changer. Votre conseiller confirme le prix et les disponibilités avant toute réservation.</p>
 </footer>
 
 <script src="js/data.js"></script>
+<script src="js/data-en.js"></script>
+<script src="js/i18n.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

@@ -6,6 +6,8 @@ Site vitrine de l'agence Compass Voyage (billets d'avion, Omra & Hajj, séjours 
 - `index.html` : accueil, questionnaire « Quel voyage est fait pour vous ? », catalogue des forfaits, services, contact.
 - `voyages/<id>.html` : une page par forfait (programme, inclus, galerie, contact de l'agent).
 - `js/data.js` : **tout le contenu modifiable** : coordonnées de l'agent (`AGENCY.agent`) et forfaits (`TRIPS`).
+- `js/data-en.js` : texte anglais des forfaits (`TRIPS_EN`, même `id` que dans `data.js`).
+- `js/i18n.js` : bouton FR / EN et texte anglais des pages. Le texte français reste dans le HTML (`data-i18n`). La langue choisie est gardée dans le navigateur ; `?lang=en` ou `?lang=fr` dans l'adresse la force.
 - `js/app.js` : affichage et moteur de recommandation (score calculé dans le navigateur).
 - `css/style.css` : couleurs reprises du logo (bordeaux `#8e1b1e`, or `#c9a04f`, crème).
 - `assets/img/` : logo et photos tirées des programmes des partenaires.
@@ -15,6 +17,7 @@ Chaque forfait a des caractéristiques notées de 0 à 3 (désert, plage, cultur
 
 ## Ajouter un forfait
 1. Ajouter un objet dans `TRIPS` (`js/data.js`) avec un `id` unique, et ses photos dans `assets/img/`.
+   Ajouter sa version anglaise dans `TRIPS_EN` (`js/data-en.js`) ; sinon le texte français s'affiche aussi en anglais.
 2. Copier `voyages/dakhla.html` vers `voyages/<id>.html`, puis changer `data-trip="<id>"`, le `<title>` et la description.
 
 ## Mise en ligne sur GitHub Pages

@@ -14,16 +14,22 @@
 <body class="trip-body">
 
 <header class="site-header" id="top">
-  <a class="brand" href="../index.html" aria-label="Compass Voyage, accueil">
+  <a class="brand" href="../index.html" data-i18n-attr="aria-label:nav.home" aria-label="Compass Voyage, accueil">
     <img src="../assets/img/logo-embleme.png" alt="" width="56" height="38">
     <span class="brand-text"><span class="brand-name">Compass</span><span class="brand-sub">Voyage</span></span>
   </a>
-  <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+  <div class="header-right">
+    <div class="lang-switch" role="group" aria-label="Langue / Language">
+      <button type="button" data-lang="fr" lang="fr">FR</button>
+      <button type="button" data-lang="en" lang="en">EN</button>
+    </div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+  </div>
   <nav id="nav" class="nav">
-    <a href="../index.html#trouver">Trouver mon voyage</a>
-    <a href="../index.html#forfaits">Nos forfaits</a>
-    <a href="../index.html#services">Services</a>
-    <a href="../index.html#contact" class="nav-cta">Contact</a>
+    <a href="../index.html#trouver" data-i18n="nav.finder">Trouver mon voyage</a>
+    <a href="../index.html#forfaits" data-i18n="nav.packages">Nos forfaits</a>
+    <a href="../index.html#services" data-i18n="nav.services">Services</a>
+    <a href="../index.html#contact" class="nav-cta" data-i18n="nav.contact">Contact</a>
   </nav>
 </header>
 
@@ -32,12 +38,14 @@
 </main>
 
 <footer class="site-footer">
-  <p><strong>Compass Voyage</strong> · Billets d'avion · Omra & Hajj · Séjours organisés</p>
-  <p class="small">Les prix sont indiqués en dirhams marocains (MAD), par personne, au départ de Casablanca, et peuvent changer. Votre conseiller confirme le prix et les disponibilités avant toute réservation.</p>
+  <p><strong>Compass Voyage</strong> · <span data-i18n="ft.services">Billets d'avion · Omra & Hajj · Séjours organisés</span></p>
+  <p class="small" data-i18n="ft.note">Les prix sont indiqués en dirhams marocains (MAD), par personne, au départ de Casablanca, et peuvent changer. Votre conseiller confirme le prix et les disponibilités avant toute réservation.</p>
 </footer>
 
 <script>window.SITE_BASE = "../";</script>
 <script src="../js/data.js"></script>
+<script src="../js/data-en.js"></script>
+<script src="../js/i18n.js"></script>
 <script src="../js/app.js"></script>
 </body>
 </html>
